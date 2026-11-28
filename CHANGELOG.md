@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 1.3
+
+- Tailscale: every WiFi node now has its own Tailscale network, so you can use nodes in different tailnets. The WiFi / Tailscale tab lists your nodes, each showing its own network; tap a node to connect and it switches to that network by itself. Everything about a node, including its Tailscale sign-in, is edited in one place (✎). Two nodes in the same network can share one sign-in. The separate Tailscale screen is gone, and your existing sign-in is kept.
+- Fixed: cancelling a connection while the local network was still being tried could leave the app stuck on "Starting Tailscale…".
+
 ## 1.2.9
 
 - Direct chats: delivery time is shown in seconds (e.g. 12.345 s) instead of milliseconds, and "direct" under a message now reads "routed".
@@ -249,6 +254,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 1.3
+
+- Tailscale: svaki WiFi nod sada ima svoju Tailscale mrežu, pa možeš koristiti nodove na različitim mrežama. Kartica WiFi / Tailscale prikazuje popis tvojih nodova, svaki sa svojom mrežom; odabirom noda aplikacija se sama prebaci na njegovu mrežu. Sve o nodu, uključujući Tailscale prijavu, uređuje se na jednom mjestu (✎). Dva noda na istoj mreži mogu dijeliti prijavu. Zasebnog zaslona Tailscale više nema, a postojeća prijava ostaje.
+- Ispravljeno: prekidom spajanja dok se još isprobavala lokalna mreža aplikacija je mogla ostati na "Pokrećem Tailscale…".
 
 ## 1.2.9
 
