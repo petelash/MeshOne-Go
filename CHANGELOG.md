@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 1.3.2
+
+- Direct messages: a delivered message no longer changes. If the confirmation arrived just as the app was preparing the next attempt, the message could afterwards be shown as sent by flood (or as not delivered).
+- Wording fix in two command explanations (Croatian and Serbian).
+
 ## 1.3.1
 
 - Direct messages: in Settings → Direct message retries you can now choose how many times an unconfirmed message is sent along the route (1–5) and then how many times as flood (0–5, 0 = never switch to flood). The default is 3 and 3, as before.
@@ -260,6 +265,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 1.3.2
+
+- Direktne poruke: prikaz isporučene poruke više se ne mijenja. Ako je potvrda stigla baš dok je aplikacija pripremala sljedeći pokušaj, poruka se nakon toga mogla prikazati kao poslana floodom (ili kao neisporučena).
+- Ispravljen tekst u dva objašnjenja naredbi.
 
 ## 1.3.1
 
