@@ -4,6 +4,12 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 1.3.1
+
+- Direct messages: in Settings → Direct message retries you can now choose how many times an unconfirmed message is sent along the route (1–5) and then how many times as flood (0–5, 0 = never switch to flood). The default is 3 and 3, as before.
+- The start-up screen now follows the phone's light or dark mode (it was always dark). The app itself already did so with the theme set to “System”, which is the default.
+- Fixed: after switching a direct message to flood the app still thought the contact had a route, so the next message made extra flood attempts.
+
 ## 1.3
 
 - Tailscale: every WiFi node now has its own Tailscale network, so you can use nodes in different tailnets. The WiFi / Tailscale tab lists your nodes, each showing its own network; tap a node to connect and it switches to that network by itself. Everything about a node, including its Tailscale sign-in, is edited in one place (✎). Two nodes in the same network can share one sign-in. The separate Tailscale screen is gone, and your existing sign-in is kept.
@@ -254,6 +260,12 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 1.3.1
+
+- Direktne poruke: u Postavke → Ponavljanje direktnih poruka sada biraš koliko se puta poruka bez potvrde šalje rutom (1–5), a zatim koliko puta floodom (0–5, 0 = bez prelaska na flood). Zadano je 3 i 3, kao i dosad.
+- Zaslon pri pokretanju sada prati svijetli ili tamni način mobitela (dosad je uvijek bio taman). Sama aplikacija to je već radila uz temu „Sustav”, koja je zadana.
+- Ispravljeno: nakon prelaska na flood aplikacija je i dalje mislila da kontakt ima rutu, pa je sljedeća poruka imala suvišne flood pokušaje.
 
 ## 1.3
 
