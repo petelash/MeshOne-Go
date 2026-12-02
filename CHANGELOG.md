@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.0.1
+
+- New **Node console** (Settings): text commands for the node you are connected to, in the usual CLI words: `get`/`set` (name, radio, tx, lat, lon, custom variables), `ver`, `vars`, `stats`, `clock sync`, `advert [flood]` and `reboot confirm`. The commands go to the node over the same link as the other settings, not over the air; `help` lists them.
+
 ## 2.0.0
 
 - Several nodes at the same time: one node over the network (WiFi or Tailscale), one over USB and up to four over Bluetooth. Tap the node name at the top to switch between nodes, see their battery and unread messages, disconnect one or connect another. The same node is never connected twice.
@@ -274,6 +278,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.0.1
+
+- Nova **Konzola noda** (Postavke): tekstualne naredbe za node na koji si spojen, uobičajenim CLI riječima: `get`/`set` (naziv, radio, tx, lat, lon, prilagođene varijable), `ver`, `vars`, `stats`, `clock sync`, `advert [flood]` i `reboot confirm`. Naredbe idu nodu istom vezom kao i ostale postavke, ne preko radija; `help` ih nabraja.
 
 ## 2.0.0
 
