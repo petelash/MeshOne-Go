@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.0.3
+
+- Node tags can now have up to five characters (was three). A tag's width follows its text, and in the node list all tags are as wide as the longest one.
+
 ## 2.0.2
 
 - Node console: the history of typed commands and answers is kept (per node, also after restarting the app) until you clear it with the broom.
@@ -284,6 +288,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.0.3
+
+- Oznake nodova sada mogu imati do pet znakova (bilo ih je tri). Širina oznake prati njezin tekst, a u popisu nodova sve su oznake široke kao najduža.
 
 ## 2.0.2
 
