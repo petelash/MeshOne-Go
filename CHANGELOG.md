@@ -4,6 +4,15 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.0.0
+
+- Several nodes at the same time: one node over the network (WiFi or Tailscale), one over USB and up to four over Bluetooth. Tap the node name at the top to switch between nodes, see their battery and unread messages, disconnect one or connect another. The same node is never connected twice.
+- Every node has a colour and a short tag (given automatically, changeable by tapping it in the list). They show in the header, in the node list and on notifications; notifications of several nodes carry the node name, and the "Unread" chip covers all nodes.
+- Settings → Connect at start-up: choose which saved nodes connect when the app starts. Settings → Sending to channels: when the same channel is on several connected nodes, choose which node sends (the open one, ask every time, or a default node). Direct messages always go through the node of the conversation.
+- New Readings screen: tap the battery percentage at the top. Battery with a chart of the last 24 hours or 7 days (kept on the phone), noise, airtime, uptime, the node's sensors and packet counters, refreshed every half minute.
+- The battery history stays on the phone for every node, and the chart can be opened without a connection: **Battery of nodes** on the connect screen lists the nodes that have kept readings (with the last reading and when it was taken).
+- Direct messages: a late confirmation of an earlier attempt now counts as delivery.
+
 ## 1.3.2
 
 - Direct messages: a delivered message no longer changes. If the confirmation arrived just as the app was preparing the next attempt, the message could afterwards be shown as sent by flood (or as not delivered).
@@ -265,6 +274,15 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.0.0
+
+- Više nodova istodobno: jedan node preko mreže (WiFi ili Tailscale), jedan preko USB-a i do četiri preko Bluetootha. Dodir na ime nodea pri vrhu prebacuje između nodova, pokazuje njihovu bateriju i nepročitane poruke te omogućuje prekid jedne veze ili spajanje drugog nodea. Isti se node nikad ne spaja dvaput.
+- Svaki node ima boju i kratku oznaku (dodijeljene su same, a mijenjaju se dodirom na popisu). Vide se u zaglavlju, na popisu nodova i na obavijestima; obavijesti više nodova nose ime nodea, a čip „Nepročitano” obuhvaća sve nodove.
+- Postavke → Spajanje pri pokretanju: biraš koji se spremljeni nodovi spajaju kad se aplikacija pokrene. Postavke → Slanje na kanale: kad je isti kanal na više spojenih nodova, biraš koji node šalje (otvoreni, pitaj svaki put ili zadani node). Direktne poruke uvijek idu preko nodea razgovora.
+- Novi zaslon Očitanja: dodirni postotak baterije pri vrhu. Baterija s grafom zadnjih 24 sata ili 7 dana (čuva se na mobitelu), šum, zauzetost zraka, vrijeme rada, senzori nodea i brojači paketa; osvježava se svakih pola minute.
+- Povijest baterije ostaje na mobitelu za svaki node, a graf se može otvoriti i bez veze: **Baterija nodova** na zaslonu spajanja nabraja nodove koji imaju spremljena očitanja (sa zadnjim očitanjem i vremenom kad je zapisano).
+- Direktne poruke: kasna potvrda ranijeg pokušaja sada se računa kao isporuka.
 
 ## 1.3.2
 
