@@ -4,6 +4,12 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.0.2
+
+- Node console: the history of typed commands and answers is kept (per node, also after restarting the app) until you clear it with the broom.
+- Settings no longer shows the node's own telemetry (it is in the Readings screen).
+- Settings: *Statistics* is now a submenu (opens a window), like *Contact permissions* and *Direct message retries*, instead of a long list in Settings.
+
 ## 2.0.1
 
 - New **Node console** (Settings): text commands for the node you are connected to, in the usual CLI words: `get`/`set` (name, radio, tx, lat, lon, custom variables), `ver`, `vars`, `stats`, `clock sync`, `advert [flood]` and `reboot confirm`. The commands go to the node over the same link as the other settings, not over the air; `help` lists them.
@@ -278,6 +284,12 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.0.2
+
+- Konzola noda: povijest upisanih naredbi i odgovora ostaje (po nodu, i nakon ponovnog pokretanja aplikacije) dok je ne obrišeš metlicom.
+- Postavke više ne prikazuju telemetriju vlastitog noda (nalazi se na zaslonu Očitanja).
+- Postavke: *Statistika* je sada podmeni (otvara prozor), kao *Dozvole kontakata* i *Ponavljanje direktnih poruka*, umjesto dugog popisa u Postavkama.
 
 ## 2.0.1
 
