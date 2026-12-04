@@ -4,6 +4,15 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.0.5
+
+- Neighbouring repeaters: new map view (map icon in the top bar). Repeaters with a known location are drawn with their name, SNR and distance, coloured by signal strength, with a line from your node; tap one for details.
+- Message menu (long press): new **ACK** for received channel and direct messages. It sends a short answer with the route the message came by (repeater names, hops, SNR); in a channel it mentions the author.
+
+## 2.0.4
+
+- Contact screen, *Path*: the discovered path (outgoing and incoming) and the Trace hops now show the repeaters' names instead of hash codes. A repeater that is not known is still shown by its hash.
+
 ## 2.0.3
 
 - Node tags can now have up to five characters (was three). A tag's width follows its text, and in the node list all tags are as wide as the longest one.
@@ -288,6 +297,15 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.0.5
+
+- Susjedni repetitori: novi prikaz na karti (ikona karte u gornjoj traci). Repetitori poznate lokacije crtaju se s imenom, SNR-om i udaljenošću, obojeni prema jakosti signala, s linijom od tvog noda; dodirom se otvaraju detalji.
+- Izbornik poruke (dugi dodir): novi **ACK** za primljene poruke na kanalu i izravne poruke. Šalje kratak odgovor s putanjom kojom je poruka stigla (nazivi repetitora, hopovi, SNR); na kanalu spominje autora.
+
+## 2.0.4
+
+- Zaslon kontakta, *Putanja*: otkrivena putanja (odlazna i dolazna) i hopovi u Traceu sada prikazuju nazive repetitora umjesto hash kodova. Repetitor koji nije poznat i dalje se prikazuje svojim hashom.
 
 ## 2.0.3
 
