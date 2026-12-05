@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.2.1
+
+- The home-screen widget is smaller: it can be resized down to one row (it had a large minimum height) and no longer has a title line.
+
 ## 2.2.0
 
 - **Scan QR codes:** adding a contact or channel now works by scanning its QR code with the camera (or from a picture). The contact button (+) and *New channel* have a *Scan QR* button; a pasted `meshcore://` link works too.
@@ -312,6 +316,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.2.1
+
+- Widget na početnom zaslonu je manji: može se smanjiti do jednog reda (prije je imao veliku minimalnu visinu) i nema više naslovnog retka.
 
 ## 2.2.0
 
