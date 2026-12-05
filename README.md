@@ -63,6 +63,7 @@ The app checks this repository once a day (Settings → About → *Check for upd
 ## Licence
 MeshOne Go © 2026 Marinko Vrbanić, released under the **[MIT licence](LICENSE)**.
 You may freely use, copy, modify and share it, as long as you keep the copyright notice and the licence text.
+The source code is not published for now; the app is distributed as an APK in the releases.
 The app is provided **"as is", without any warranty**; the author is not liable for any damage arising from its use.
 
 Unofficial client – not affiliated with the MeshCore project or Tailscale Inc. MeshCore and Tailscale belong to their owners.
@@ -146,6 +147,7 @@ Aplikacija jednom dnevno provjerava ovaj repozitorij (Postavke → O aplikaciji 
 ## Licenca
 MeshOne Go © 2026 Marinko Vrbanić, objavljeno pod **[MIT licencom](LICENSE)**.
 Aplikaciju smiješ slobodno koristiti, kopirati, mijenjati i dijeliti, uz uvjet da zadržiš navod autora i tekst licence.
+Izvorni kod za sada nije javno objavljen; aplikacija se distribuira kao APK u izdanjima.
 Aplikacija se daje **„kakva jest”, bez ikakvog jamstva**; autor ne odgovara za štetu nastalu njezinim korištenjem.
 
 Neslužbeni klijent – nije povezan s MeshCore projektom ni s tvrtkom Tailscale Inc. MeshCore i Tailscale pripadaju svojim vlasnicima.
@@ -218,6 +220,7 @@ Az alkalmazás naponta egyszer ellenőrzi ezt a tárolót (Beállítások → N�
 ## Licenc
 MeshOne Go © 2026 Marinko Vrbanić, az **[MIT licenc](LICENSE)** alatt kiadva.
 Szabadon használhatod, másolhatod, módosíthatod és megoszthatod, ha megtartod a szerzői jogi megjegyzést és a licenc szövegét.
+A forráskód egyelőre nem nyilvános; az alkalmazást APK-ként terjesztjük a kiadásokban.
 Az alkalmazás **„ahogy van”, mindenféle garancia nélkül** kerül átadásra; a szerző nem felel a használatából eredő károkért.
 
 Nem hivatalos kliens – nem kapcsolódik a MeshCore projekthez és a Tailscale Inc. céghez. A MeshCore és a Tailscale a tulajdonosaiké.
@@ -290,6 +293,7 @@ Aplikacija jednom dnevno proverava ovaj repozitorijum (Podešavanja → O aplika
 ## Licenca
 MeshOne Go © 2026 Marinko Vrbanić, objavljeno pod **[MIT licencom](LICENSE)**.
 Aplikaciju smeš slobodno da koristiš, kopiraš, menjaš i deliš, uz uslov da zadržiš navod autora i tekst licence.
+Izvorni kod za sada nije javno objavljen; aplikacija se distribuira kao APK u izdanjima.
 Aplikacija se daje **„takva kakva jeste”, bez ikakve garancije**; autor ne odgovara za štetu nastalu njenim korišćenjem.
 
 Nezvanični klijent – nije povezan sa MeshCore projektom ni sa kompanijom Tailscale Inc. MeshCore i Tailscale pripadaju svojim vlasnicima.
@@ -362,6 +366,7 @@ Die App prüft dieses Repository einmal täglich (Einstellungen → Über die Ap
 ## Lizenz
 MeshOne Go © 2026 Marinko Vrbanić, veröffentlicht unter der **[MIT-Lizenz](LICENSE)**.
 Du darfst die App frei nutzen, kopieren, verändern und weitergeben, solange du den Urhebervermerk und den Lizenztext beibehältst.
+Der Quellcode ist vorerst nicht veröffentlicht; die App wird als APK in den Releases verteilt.
 Die App wird **„wie besehen”, ohne jegliche Gewährleistung** bereitgestellt; der Autor haftet nicht für Schäden, die aus ihrer Nutzung entstehen.
 
 Inoffizieller Client – nicht mit dem MeshCore-Projekt oder Tailscale Inc. verbunden. MeshCore und Tailscale gehören ihren Eigentümern.
@@ -434,6 +439,7 @@ Aplicația verifică acest depozit o dată pe zi (Setări → Despre aplicație 
 ## Licență
 MeshOne Go © 2026 Marinko Vrbanić, publicat sub **[licența MIT](LICENSE)**.
 Poți folosi, copia, modifica și distribui liber aplicația, cu condiția să păstrezi mențiunea autorului și textul licenței.
+Codul sursă nu este publicat deocamdată; aplicația este distribuită ca APK în versiuni.
 Aplicația este oferită **„ca atare”, fără nicio garanție**; autorul nu răspunde pentru daunele rezultate din utilizarea ei.
 
 Client neoficial – nu este afiliat cu proiectul MeshCore sau cu Tailscale Inc. MeshCore și Tailscale aparțin proprietarilor lor.
@@ -506,6 +512,7 @@ MeshOne Go и **[MeshCore Tailscale Companion](https://github.com/petelash/meshc
 ## Лиценз
 MeshOne Go © 2026 Marinko Vrbanić, публикувано под **[лиценз MIT](LICENSE)**.
 Можеш свободно да ползваш, копираш, променяш и споделяш приложението, при условие че запазиш името на автора и текста на лиценза.
+Изходният код засега не е публикуван; приложението се разпространява като APK в изданията.
 Приложението се предоставя **„както е“, без каквато и да е гаранция**; авторът не носи отговорност за вреди от използването му.
 
 Неофициален клиент – не е свързан с проекта MeshCore, нито с Tailscale Inc. MeshCore и Tailscale принадлежат на своите собственици.
@@ -578,6 +585,7 @@ Aplikacija enkrat na dan preveri ta repozitorij (Nastavitve → O aplikaciji →
 ## Licenca
 MeshOne Go © 2026 Marinko Vrbanić, objavljeno pod **[licenco MIT](LICENSE)**.
 Aplikacijo smeš prosto uporabljati, kopirati, spreminjati in deliti, če ohraniš navedbo avtorja in besedilo licence.
+Izvorna koda za zdaj ni javno objavljena; aplikacija se razširja kot APK v izdajah.
 Aplikacija je ponujena **»takšna, kot je«, brez kakršnega koli jamstva**; avtor ne odgovarja za škodo, nastalo z njeno uporabo.
 
 Neuradni odjemalec – ni povezan s projektom MeshCore ali podjetjem Tailscale Inc. MeshCore in Tailscale pripadata svojima lastnikoma.
