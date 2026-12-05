@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.2.2
+
+- Tailscale: the app no longer gives up after 8 s while the tunnel to the node is still being set up. The node's first answer is awaited for up to 25 s and other requests over Tailscale for at least 15 s, so the "Node does not respond" error on the first connect and false link drops when the tunnel stalls for a moment are gone.
+
 ## 2.2.1
 
 - The home-screen widget is smaller: it can be resized down to one row (it had a large minimum height) and no longer has a title line.
@@ -316,6 +320,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.2.2
+
+- Tailscale: aplikacija više ne odustaje nakon 8 s dok se tunel prema nodu još uspostavlja. Prvi odgovor noda čeka do 25 s, a ostali upiti kroz Tailscale najmanje 15 s, pa nestaje "Node ne odgovara" pri prvom spajanju i lažni prekidi veze kad tunel na trenutak zastane.
 
 ## 2.2.1
 
