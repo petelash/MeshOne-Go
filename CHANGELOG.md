@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.1.0
+
+- Settings are reorganised: the main screen is a short list of cards (Node, Radio, Contacts and messages, Notifications, Appearance and language, Connection and background, Device and maintenance, About), each opening its own page. New search field to find a setting quickly. *Restart node* is now in a separate danger zone. *Custom variables* that are on/off (e.g. GPS) are now switches.
+- QR codes: *My contact QR* in Settings › Node, and a QR code under *Show channel key* (channel link with its key). Room servers and other contacts get *QR code* too. Each can be shared as a picture, saved to the gallery or copied as a link.
+
 ## 2.0.5
 
 - Neighbouring repeaters: new map view (map icon in the top bar). Repeaters with a known location are drawn with their name, SNR and distance, coloured by signal strength, with a line from your node; tap one for details.
@@ -297,6 +302,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.1.0
+
+- Postavke su preuređene: glavni ekran je kratak popis kartica (Node, Radio, Kontakti i poruke, Obavijesti, Izgled i jezik, Veza i pozadina, Uređaj i održavanje, O aplikaciji), a svaka otvara svoju stranicu. Novo polje za pretragu za brzo pronalaženje postavke. *Restartaj node* je sada u zasebnoj opasnoj zoni. *Prilagođene varijable* koje su uključeno/isključeno (npr. GPS) sada su prekidači.
+- QR kodovi: *QR kod mog kontakta* u Postavke › Node te QR kod ispod *Prikaži ključ kanala* (poveznica kanala s ključem). Room serveri i ostali kontakti također imaju *QR kod*. Svaki se može podijeliti kao slika, spremiti u galeriju ili kopirati kao poveznica.
 
 ## 2.0.5
 
