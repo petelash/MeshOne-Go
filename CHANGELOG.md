@@ -4,6 +4,16 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.2.0
+
+- **Scan QR codes:** adding a contact or channel now works by scanning its QR code with the camera (or from a picture). The contact button (+) and *New channel* have a *Scan QR* button; a pasted `meshcore://` link works too.
+- **Backup:** Settings › About › *Save a backup* writes nodes, contacts, messages, colours and settings to one file; *Restore from a backup* puts them back (useful for a new phone). The file contains passwords and Tailscale keys, keep it safe.
+- **Message search:** menu (⋮) › *Search messages* finds text in all conversations of the node; tap a result to open the chat.
+- **Low battery notice:** a notification when a node's battery drops below 15% (can be turned off in Notifications).
+- **Readings:** new *Noise over time* chart (24 h / 7 days) and a *Readings* card in Settings that opens the screen.
+- **Widget:** a home-screen widget shows every connected node with its battery and unread messages.
+- Message menu › **ACK** now puts the answer into the message field, so you can edit it before you send it. It always goes out through the node that received the message.
+
 ## 2.1.0
 
 - Settings are reorganised: the main screen is a short list of cards (Node, Radio, Contacts and messages, Notifications, Appearance and language, Connection and background, Device and maintenance, About), each opening its own page. New search field to find a setting quickly. *Restart node* is now in a separate danger zone. *Custom variables* that are on/off (e.g. GPS) are now switches.
@@ -302,6 +312,16 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.2.0
+
+- **Skeniranje QR kodova:** kontakt ili kanal sada se dodaje skeniranjem QR koda kamerom (ili iz slike). Gumb kontakta (+) i *Novi kanal* imaju *Skeniraj QR*; radi i zalijepljeni `meshcore://` link.
+- **Sigurnosna kopija:** Postavke › O aplikaciji › *Spremi sigurnosnu kopiju* sprema nodeove, kontakte, poruke, boje i postavke u jednu datoteku, a *Vrati iz sigurnosne kopije* ih vraća (korisno za novi telefon). Datoteka sadrži lozinke i Tailscale ključeve, čuvaj je na sigurnom.
+- **Pretraga poruka:** izbornik (⋮) › *Pretraga poruka* traži tekst u svim razgovorima noda; dodir na rezultat otvara chat.
+- **Obavijest o slaboj bateriji:** obavijest kad baterija noda padne ispod 15% (isključuje se u Obavijestima).
+- **Očitanja:** novi graf *Šum kroz vrijeme* (24 h / 7 dana) i kartica *Očitanja* u Postavkama koja otvara zaslon.
+- **Widget:** widget na početnom zaslonu prikazuje svaki spojeni node s baterijom i nepročitanim porukama.
+- Izbornik poruke › **ACK** sada stavlja odgovor u polje za poruku, pa ga možeš urediti prije slanja. Uvijek se šalje preko noda koji je primio poruku.
 
 ## 2.1.0
 
