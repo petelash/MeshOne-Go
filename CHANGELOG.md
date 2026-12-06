@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.3.2
+
+- **Widget *Messages, overview*:** when something is unread, a tap opens that unread conversation straight away.
+- **Channel widget:** choosing another channel with *Edit* now really changes what the widget shows (the old channel stayed).
+
 ## 2.3.1
 
 - **Widget *Nodes, compact*:** a battery symbol that follows the charge sits next to the percentage. Tapping the node name opens the app on that node, tapping the battery opens its readings (telemetry), and tapping the message counter opens the newest unread conversation of that node.
@@ -333,6 +338,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.3.2
+
+- **Widget *Poruke, pregled*:** kad ima nepročitanih poruka, dodir odmah otvara tu nepročitanu poruku.
+- **Widget kanala:** odabir drugog kanala preko *Uredi* sada stvarno mijenja prikaz widgeta (ostajao je stari kanal).
 
 ## 2.3.1
 
