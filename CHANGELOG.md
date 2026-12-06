@@ -4,6 +4,19 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.3.1
+
+- **Widget *Nodes, compact*:** a battery symbol that follows the charge sits next to the percentage. Tapping the node name opens the app on that node, tapping the battery opens its readings (telemetry), and tapping the message counter opens the newest unread conversation of that node.
+- **Widget *Nodes, cards*:** tapping a card opens the app on that node.
+- **Channel widget:** the title reads "Channel: #name" with a gap under it, and the quick replies look like the filter buttons in the app. Tapping a quick reply first asks "Send this reply?" in a small window and sends only after you confirm. Changes to the quick replies in Settings are saved automatically and show in the widget at once.
+- All widgets can be resized down to a very small size. Settings › Widgets › **Widget appearance:** the transparency of the background of all widgets.
+
+## 2.3.0
+
+- **More widgets:** next to the existing widget there are now *Nodes, compact* (one line per node), *Nodes, cards* (coloured battery bar and the link), *Messages, overview* (unread and the latest message) and *Channel with reply*.
+- **Channel widget:** when you add it you pick a node and a channel; it shows the latest messages of that channel. You answer right from the widget: *Reply* opens a small text window and the quick buttons send a ready-made text with one tap. The message always goes out through the node of that channel.
+- Settings › **Widgets:** edit the three quick replies and add widgets to the home screen with a shortcut.
+
 ## 2.2.2
 
 - Tailscale: the app no longer gives up after 8 s while the tunnel to the node is still being set up. The node's first answer is awaited for up to 25 s and other requests over Tailscale for at least 15 s, so the "Node does not respond" error on the first connect and false link drops when the tunnel stalls for a moment are gone.
@@ -320,6 +333,19 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.3.1
+
+- **Widget *Nodovi, kompaktno*:** uz postotak je simbol baterije koji prati napunjenost. Dodir na naziv noda otvara aplikaciju na tom nodu, dodir na bateriju otvara njegova očitanja (telemetriju), a dodir na broj poruka otvara najnoviji nepročitani razgovor tog noda.
+- **Widget *Nodovi, kartice*:** dodir na karticu otvara aplikaciju na tom nodu.
+- **Widget kanala:** naslov glasi "Kanal: #naziv", ispod njega je razmak, a brzi odgovori izgledaju kao gumbi filtera u aplikaciji. Dodir na brzi odgovor prvo pita u malom prozoru "Poslati odgovor?" i šalje tek nakon potvrde. Izmjene brzih odgovora u Postavkama spremaju se same i odmah se vide u widgetu.
+- Svi widgeti se mogu smanjiti na vrlo malu veličinu. Postavke › Widgeti › **Izgled widgeta:** prozirnost pozadine svih widgeta.
+
+## 2.3.0
+
+- **Više widgeta:** uz postojeći widget sada postoje *Nodovi, kompaktno* (jedan redak po nodu), *Nodovi, kartice* (traka baterije u boji i veza), *Poruke, pregled* (nepročitane i zadnja poruka) i *Kanal s odgovorom*.
+- **Widget kanala:** pri dodavanju biraš node i kanal; widget prikazuje zadnje poruke tog kanala. Odgovoriš izravno iz widgeta: gumb *Odgovori* otvara mali prozor za tekst, a brzi gumbi jednim dodirom šalju gotov tekst. Poruka uvijek ide kroz node tog kanala.
+- Postavke › **Widgeti:** uređivanje tri brza odgovora i prečaci za dodavanje widgeta na početni ekran.
 
 ## 2.2.2
 
