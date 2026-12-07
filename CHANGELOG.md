@@ -4,6 +4,12 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.3.3
+
+- **Widget *Messages, overview*:** it now lists the unread messages themselves (up to three conversations, newest first, with the number of unread in each), and tapping one opens that conversation. The batteries are shown with the battery symbol, as in the compact nodes widget. With nothing unread it only says so.
+- **Notifications:** a message notification now has a *Reply* button with a text field, so you can answer a channel or a contact right from the notification, without opening the app. The reply goes out through the node the message came from. The *Mute* button is gone from notifications.
+- **Muted contact:** in a chat with a muted contact the crossed-out bell now shows at the top right, before the other icons (the same symbol as in the contact list).
+
 ## 2.3.2
 
 - **Widget *Messages, overview*:** when something is unread, a tap opens that unread conversation straight away.
@@ -338,6 +344,12 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.3.3
+
+- **Widget *Poruke, pregled*:** sada prikazuje same nepročitane poruke (do tri razgovora, najnovije prve, s brojem nepročitanih u svakom), a dodir na jednu otvara taj razgovor. Baterije su prikazane sa simbolom baterije, kao u widgetu Nodovi, kompaktno. Kad nema nepročitanih, samo to piše.
+- **Obavijesti:** obavijest o poruci sada ima gumb *Odgovori* s poljem za pisanje, pa možeš odgovoriti na kanal ili kontaktu izravno iz obavijesti, bez otvaranja aplikacije. Odgovor ide kroz node s kojeg je poruka stigla. Gumb *Utišaj* je maknut iz obavijesti.
+- **Utišan kontakt:** u razgovoru s utišanim kontaktom gore desno, prije ostalih ikona, stoji prekrižena zvonca (isti simbol kao u popisu kontakata).
 
 ## 2.3.2
 
