@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.3.4
+
+- **Tailscale with the screen off:** the "Connection to the node lost" notice no longer pops up every few minutes. The link check over Tailscale now gives the tunnel three chances 10 s apart to wake up, and if the link drops anyway, you are told only when the node is still unreachable after two minutes (the app reconnects by itself in the meantime).
+
 ## 2.3.3
 
 - **Widget *Messages, overview*:** it now lists the unread messages themselves (up to three conversations, newest first, with the number of unread in each), and tapping one opens that conversation. The batteries are shown with the battery symbol, as in the compact nodes widget. With nothing unread it only says so.
@@ -344,6 +348,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.3.4
+
+- **Tailscale s ugašenim ekranom:** obavijest "Veza s nodeom je prekinuta" više ne iskače svakih par minuta. Provjera veze preko Tailscalea sada tunelu daje tri prilike u razmaku od 10 s da se probudi, a ako veza ipak padne, obavijest stiže tek kad node ni nakon dvije minute nije dostupan (aplikacija se u međuvremenu sama ponovno spaja).
 
 ## 2.3.3
 
