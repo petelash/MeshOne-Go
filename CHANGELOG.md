@@ -4,6 +4,18 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.4.0
+
+- **My repeaters and rooms** (menu › *My repeaters and rooms*, or *Add to mine* on a repeater or room server contact): a list of your own repeaters and room servers with their state, battery and signal, checked automatically.
+- **Monitoring node:** you choose one saved node at a fixed place (for example the one reached over Tailscale). Only it sends the automatic checks; while it is not connected the checks wait, and after two hours you get one notice.
+- **Even checks:** the interval is one round through all devices and is spread over them, so 60 min with 5 devices means one request every 12 minutes, and there is only ever one request on the air. Adding or removing a device recomputes the schedule.
+- **Device page:** battery, RSSI/SNR, noise, uptime, airtime, packets and errors, a battery chart for 24 h / 7 days, the route from the monitoring node and admin commands (neighbours, advert, clock sync, version, reboot, CLI). Manual refresh and commands can go through any connected node that has the contact.
+- **Routes:** per device *Auto*, *Flood* or *Manual* (pick repeaters by hand, with the neighbours of the last hop offered). When a manual route does not answer twice in a row you are told, the next check goes by flood and the path found is saved as the new route.
+- **Alarms per device:** battery below a limit, no answer to N checks in a row, and a detected restart. Notifications have their own channel in Settings › Notifications.
+- **New widget *My repeaters and rooms*:** you tick the devices it shows; it shows as many as fit its size (a wide widget adds the SNR and TX airtime) and you can place more widgets for other devices. A small refresh icon on each line checks that device right away. The values stand in aligned columns.
+- **The monitoring node is also recognised by its key or name**, so it counts as connected also when it is connected through another saved entry (USB, Bluetooth, other address). When it connects again the checks go on by themselves, planned from the time of the last check.
+- **Passwords:** in every password field (login, monitored devices, Tailscale key) the character you just typed shows for a moment, and the eye on the right shows or hides the whole password.
+
 ## 2.3.4
 
 - **Tailscale with the screen off:** the "Connection to the node lost" notice no longer pops up every few minutes. The link check over Tailscale now gives the tunnel three chances 10 s apart to wake up, and if the link drops anyway, you are told only when the node is still unreachable after two minutes (the app reconnects by itself in the meantime).
@@ -348,6 +360,18 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.4.0
+
+- **Moji repetitori i sobe** (izbornik › *Moji repetitori i sobe* ili *Dodaj u moje* na kontaktu repetitora ili room servera): popis tvojih repetitora i room servera sa stanjem, baterijom i signalom, koje aplikacija sama provjerava.
+- **Nadzorni node:** biraš jedan spremljeni node na fiksnom mjestu (npr. onaj preko Tailscalea). Samo on šalje automatske provjere; dok nije spojen, provjere čekaju, a nakon dva sata dobiješ jednu obavijest.
+- **Ravnomjerne provjere:** interval je jedan krug kroz sve uređaje i dijeli se na njih, pa 60 min i 5 uređaja znači jedan upit svakih 12 minuta i u eteru je uvijek samo jedan upit. Dodavanje ili uklanjanje uređaja preračuna raspored.
+- **Stranica uređaja:** baterija, RSSI/SNR, šum, uptime, airtime, paketi i greške, graf baterije za 24 h / 7 dana, ruta s nadzornog nodea i admin naredbe (susjedi, advert, sinkronizacija sata, verzija, reboot, CLI). Ručno osvježavanje i naredbe mogu ići preko bilo kojeg spojenog nodea koji ima taj kontakt.
+- **Rute:** po uređaju *Auto*, *Flood* ili *Ručna* (repetitore biraš sam, uz ponuđene susjede zadnjeg skoka). Kad ručna ruta dvaput zaredom ne odgovori, dobiješ obavijest, sljedeća provjera ide floodom, a pronađena putanja sprema se kao nova ruta.
+- **Alarmi po uređaju:** baterija ispod praga, bez odgovora N provjera zaredom i otkriven restart. Obavijesti imaju svoj kanal u Postavke › Obavijesti.
+- **Novi widget *Moji repetitori i sobe*:** označiš uređaje koje prikazuje; prikazuje ih onoliko koliko stane u njegovu veličinu (širi widget dodaje SNR i TX airtime), a za ostale uređaje možeš dodati još widgeta. Mala ikonica za osvježavanje u svakom retku odmah provjerava taj uređaj. Vrijednosti stoje u poravnatim stupcima.
+- **Nadzorni node prepoznaje se i po ključu ili imenu**, pa se računa kao spojen i kad je spojen preko drugog spremljenog unosa (USB, Bluetooth, druga adresa). Kad se ponovno spoji, provjere se same nastavljaju, raspoređene od vremena zadnje provjere.
+- **Lozinke:** u svakom polju za lozinku (prijava, uređaji u nadzoru, Tailscale ključ) upravo upisano slovo nakratko se vidi, a oko desno prikazuje ili skriva cijelu lozinku.
 
 ## 2.3.4
 
