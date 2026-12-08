@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.4.1
+
+- **Charts with times and values:** the battery and noise charts now show the time of the start, the middle and the end under the chart (with the date when the chart spans more than a day) and the value of the top and bottom dashed line.
+
 ## 2.4.0
 
 - **My repeaters and rooms** (menu › *My repeaters and rooms*, or *Add to mine* on a repeater or room server contact): a list of your own repeaters and room servers with their state, battery and signal, checked automatically.
@@ -360,6 +364,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.4.1
+
+- **Grafovi s vremenom i vrijednostima:** graf baterije i šuma ispod sebe prikazuje vrijeme početka, sredine i kraja (s datumom kad graf obuhvaća više od jednog dana), a uz gornju i donju isprekidanu crtu piše njihova vrijednost.
 
 ## 2.4.0
 
