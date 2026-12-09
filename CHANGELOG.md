@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.4.2
+
+- **Firmware in the node settings:** Settings › Node shows the firmware on the node (version, build date, protocol) and the hardware model; a tap copies it.
+
 ## 2.4.1
 
 - **Charts with times and values:** the battery and noise charts now show the time of the start, the middle and the end under the chart (with the date when the chart spans more than a day) and the value of the top and bottom dashed line.
@@ -364,6 +368,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.4.2
+
+- **Firmware u postavkama nodea:** Postavke › Node prikazuje firmware koji je na nodu (verzija, datum izrade, protokol) i model uređaja; dodir ga kopira.
 
 ## 2.4.1
 
