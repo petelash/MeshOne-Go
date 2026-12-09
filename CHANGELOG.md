@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.4.3
+
+- **Widget *My repeaters and rooms*:** under each name a small time shows when that device was last read (with the date when it was not today). The lines are a little tighter so everything fits.
+
 ## 2.4.2
 
 - **Firmware in the node settings:** Settings › Node shows the firmware on the node (version, build date, protocol) and the hardware model; a tap copies it.
@@ -368,6 +372,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.4.3
+
+- **Widget *Moji repetitori i sobe*:** ispod svakog naziva sitno piše vrijeme zadnjeg očitanja tog uređaja (s datumom ako nije od danas). Redovi su malo zbijeniji da sve stane.
 
 ## 2.4.2
 
