@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.1
+
+- **My repeaters and rooms laid out like the widget:** one line per device with the name and the time of the last reading under it, a refresh icon, SNR, TX airtime and the battery, all in aligned columns. A device that does not answer shows the time since its last answer in the battery column.
+
 ## 2.5.0
 
 - **Repeater and room management redone, like in the original app:** on a repeater or room contact, *Open management* opens a screen with three tabs: *Status* (request it with the refresh icon), *Command line* (with the editable buttons) and *Settings*.
@@ -383,6 +387,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.1
+
+- **Moji repetitori i sobe složeni kao widget:** jedan redak po uređaju s imenom i vremenom zadnjeg očitanja ispod njega, ikonom osvježavanja, SNR-om, TX airtimeom i baterijom, sve u poravnatim stupcima. Uređaj koji ne odgovara u stupcu baterije pokazuje vrijeme od zadnjeg odgovora.
 
 ## 2.5.0
 
