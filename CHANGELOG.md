@@ -4,6 +4,17 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.0
+
+- **Repeater and room management redone, like in the original app:** on a repeater or room contact, *Open management* opens a screen with three tabs: *Status* (request it with the refresh icon), *Command line* (with the editable buttons) and *Settings*.
+- **Settings:** name and public key, the radio (frequency, bandwidth, SF, CR) and a list of tools: owner info, advert, advert intervals, position, clock sync, admin and guest password, identity key, regions, neighbours, network settings (flood hops, loop detection), repeat mode, telemetry, reboot and version. Everything asks the device only when you tap a refresh icon, so mesh traffic stays small. A guest login shows only what a guest may see.
+- **Login and questions to a repeater work like a direct message:** first the stored route, as many times as set under *Direct message retries*, then flood, the same number of times; only one question per device is on the air at a time. A refused login stops at once. The login bar shows which attempt is running, and a failure says why (no reply from the repeater, the node cannot send, or the repeater refused the command).
+- **Management no longer blocks on login:** the screen opens straight away and a bar at the top offers *Log in* or *Guest* only when you are not logged in.
+- *Repeat settings* is now called *Repeater function*.
+- The ACK answer now carries the route: for a direct message it is the reverse of your route to the contact, and for a message that came by flood it shows at least the hop count the node counted, instead of 0 hops.
+- A repeater's neighbours are listed like your own neighbouring repeaters (signal quality, SNR, distance, time).
+- Region management shows the regions as a tree: add a region inside a chosen parent, switch flood on or off with one tap, remove with a confirmation. Changes are saved on the repeater at once.
+
 ## 2.4.3
 
 - **Widget *My repeaters and rooms*:** under each name a small time shows when that device was last read (with the date when it was not today). The lines are a little tighter so everything fits.
@@ -372,6 +383,17 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.0
+
+- **Upravljanje repetitorima i sobama preuređeno kao u originalnoj aplikaciji:** na kontaktu repetitora ili sobe *Otvori upravljanje* otvara zaslon s tri kartice: *Status* (zatražiš ga ikonom osvježavanja), *Naredbena linija* (s gumbima koje možeš uređivati) i *Postavke*.
+- **Postavke:** naziv i javni ključ, radio (frekvencija, širina pojasa, SF, CR) i popis alata: podaci o vlasniku, advert, intervali adverta, pozicija, sinkronizacija sata, admin i guest lozinka, ključ identiteta, regije, susjedi, mrežne postavke (flood hopovi, otkrivanje petlji), način ponavljanja, telemetrija, restart i verzija. Uređaj se pita tek kad dotakneš ikonu osvježavanja, pa je promet u mesh mreži mali. Prijava kao gost prikazuje samo ono što gost smije vidjeti.
+- **Prijava i pitanja repetitoru rade kao direktna poruka:** prvo spremljena ruta, onoliko puta koliko je zadano u *Ponovnim pokušajima direktnih poruka*, zatim flood, isti broj puta; u zraku je samo jedno pitanje po uređaju. Odbijena prijava staje odmah. Traka za prijavu pokazuje koji je pokušaj u tijeku, a greška kaže zašto (repetitor ne odgovara, node ne može poslati ili je repetitor odbio naredbu).
+- **Upravljanje više ne traži prijavu na ulazu:** zaslon se odmah otvori, a traka na vrhu nudi *Prijava* ili *Gost* samo kad nisi prijavljen.
+- *Postavke ponavljanja* sada se zove *Funkcija repetitora*.
+- ACK odgovor sada nosi rutu: za direktnu poruku to je obrnuta ruta tvog nodea prema kontaktu, a za poruku koja je stigla floodom barem broj skokova koji je node izbrojio, umjesto 0.
+- Susjedi repetitora prikazuju se kao tvoji susjedni repetitori (kvaliteta signala, SNR, udaljenost, vrijeme).
+- Upravljanje regijama prikazuje regije kao stablo: dodaj regiju unutar odabrane nadređene, flood se uključuje i isključuje jednim dodirom, uklanjanje traži potvrdu. Promjene se odmah spremaju na repetitor.
 
 ## 2.4.3
 
