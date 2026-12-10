@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.2
+
+- **Widget refresh always goes through the Nadzorni node:** the refresh icon in the widget now sends the check only through the Nadzorni node. If it is not connected, or does not have the device as a contact, a short message says so instead of using another node. Without a chosen Nadzorni node it works as before.
+- **Node switcher in the header:** the short tags of all nodes always stand together on the left and a tap on one switches to it. The chosen node is ringed, and its name, link and battery are written to the right of the tags.
+
 ## 2.5.1
 
 - **My repeaters and rooms laid out like the widget:** one line per device with the name and the time of the last reading under it, a refresh icon, SNR, TX airtime and the battery, all in aligned columns. A device that does not answer shows the time since its last answer in the battery column.
@@ -387,6 +392,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.2
+
+- **Osvježavanje iz widgeta uvijek ide preko Nadzornog noda:** ikona osvježavanja u widgetu sada šalje provjeru samo preko Nadzornog noda. Ako nije spojen ili nema taj uređaj među kontaktima, kratka poruka to kaže umjesto da se koristi neki drugi node. Bez odabranog Nadzornog noda radi kao prije.
+- **Odabir noda u zaglavlju:** kratke oznake svih nodova uvijek stoje zajedno lijevo, a dodir na oznaku prebacuje na taj node. Odabrani node je zaokružen, a njegovo ime, veza i baterija pišu desno od oznaka.
 
 ## 2.5.1
 
