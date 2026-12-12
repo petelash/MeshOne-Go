@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.3
+
+- **Animated message route:** the route map of a message has a play button. A tap draws the route hop by hop the way the message travelled, with a dot moving from the sender to the receiver while the map follows it and zooms in where the repeaters are close together and out on long hops; with several routes they all run at once. Tap again to stop. Without it the map looks as before.
+
 ## 2.5.2
 
 - **Widget refresh always goes through the Nadzorni node:** the refresh icon in the widget now sends the check only through the Nadzorni node. If it is not connected, or does not have the device as a contact, a short message says so instead of using another node. Without a chosen Nadzorni node it works as before.
@@ -392,6 +396,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.3
+
+- **Animirana putanja poruke:** karta putanje poruke ima gumb za pokretanje. Dodir iscrtava putanju hop po hop onako kako je poruka išla, s točkom koja putuje od pošiljatelja do primatelja, a karta je prati i približava se gdje su repetitori gusto, a udaljava na dugim hopovima; kad ima više ruta, sve idu istovremeno. Ponovni dodir zaustavlja animaciju. Bez toga karta izgleda kao i prije.
 
 ## 2.5.2
 
