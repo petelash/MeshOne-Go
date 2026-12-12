@@ -4,6 +4,24 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.5
+
+- **Record the route animation:** the camera button on the route map plays the animation from the start, records it as a sharp, smooth video (with the hop and repeater label, and under the map every route on the map written out, each marked as its own dot goes on, also the repeaters with no position, the place reached marked) and opens sharing when it ends.
+- **Reply in DM picks the contact:** when the author of a channel message is not among your contacts by that exact name, a list of your contacts opens, the most alike names first, with a search field.
+- **SNR and noise charts:** a device in *My repeaters and rooms* now shows SNR and noise over the last 24 hours or 7 days, next to the battery.
+- **Quiet hours for monitoring:** in the monitoring settings, choose the hours when its notifications stay silent; what happened meanwhile comes as one notification when they end.
+- **Node busy:** when the node answers that it cannot send right now (its queue is full), the app waits a few seconds and tries once more, and if it is still busy says so in plain words.
+- Names of repeaters outside the visible part of the map are no longer drawn at its edge (they showed up before the dot reached them), and names no longer jump from side to side while the map moves.
+- **Route animation controls:** while the dot travels, the route list under the map marks the place reached on every route at once; pause and resume, step one hop forward or back (also before starting: the map zooms to the start and waits for the next step), and a label in the corner shows the hop count and the name of the repeater the dot has reached.
+- **On mains power without a battery:** a new switch on each repeater or room server. When it is on, the battery is not shown anywhere and there is no battery alarm; the list and the widget show a plug symbol in its place.
+- **Order of My repeaters and rooms:** a new button in the list opens editing of the order: drag a device by its handle or move it with the arrows. The widget and the checks follow the new order at once.
+- **Checks by hand go through the Nadzorni node:** the refresh in *My repeaters and rooms* and on a device now works like the widget: only through the Nadzorni node when one is chosen, with a short message when it is not connected or does not have the contact.
+
+## 2.5.4
+
+- **Animated message route:** the map first zooms to the start and only then does the dot set off, the animation is 20% faster, and where repeaters are close together the map zooms in closer.
+- **Reply in DM:** a long press on a message in a channel now also offers *Reply in DM*, which opens the private chat with the author with the message quoted.
+
 ## 2.5.3
 
 - **Animated message route:** the route map of a message has a play button. A tap draws the route hop by hop the way the message travelled, with a dot moving from the sender to the receiver while the map follows it and zooms in where the repeaters are close together and out on long hops; with several routes they all run at once. Tap again to stop. Without it the map looks as before.
@@ -396,6 +414,24 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.5
+
+- **Snimanje animacije rute:** gumb s kamerom na karti rute pušta animaciju od početka, snima je kao oštar i gladak video (s oznakom skoka i repetitora, a ispod karte su ispisane sve rute s karte, svaka označena kako napreduje njezina točka, i repetitori bez položaja, s označenim mjestom do kojeg je poruka stigla) i na kraju otvara dijeljenje.
+- **Odgovori u DM nudi odabir kontakta:** kad autor poruke u kanalu nije u kontaktima pod točno tim imenom, otvara se popis kontakata, najsličnija imena prva, s poljem za traženje.
+- **Grafikoni SNR-a i šuma:** uređaj u *Moji repetitori i sobe* sada uz bateriju pokazuje SNR i šum kroz zadnja 24 sata ili 7 dana.
+- **Tihi sati za nadzor:** u postavkama nadzora odaberi sate u kojima se njegove obavijesti ne oglašavaju; što se u međuvremenu dogodilo stiže kao jedna obavijest kad završe.
+- **Node zauzet:** kad node javi da trenutno ne može poslati (red je pun), aplikacija pričeka nekoliko sekundi i pokuša još jednom, a ako je i dalje zauzet, to jasno napiše.
+- Imena repetitora izvan vidljivog dijela karte više se ne crtaju uz njezin rub (pojavljivala su se prije nego bi točka stigla do njih), a imena više ne skaču s jedne strane na drugu dok se karta pomiče.
+- **Upravljanje animacijom rute:** dok točka putuje, popis ruta ispod karte istodobno na svim rutama označava mjesto do kojeg je poruka stigla; pauza i nastavak, korak po jedan skok naprijed ili natrag (i prije pokretanja: karta se približi početku i čeka sljedeći korak), a oznaka u kutu pokazuje broj skoka i ime repetitora do kojeg je točka stigla.
+- **Na napajanju bez baterije:** novi prekidač na svakom repetitoru i room serveru. Kad je uključen, baterija se nigdje ne prikazuje i nema alarma za bateriju; na popisu i u widgetu na njezinom je mjestu simbol utikača.
+- **Redoslijed mojih repetitora i soba:** novi gumb na popisu otvara uređivanje redoslijeda: uređaj povučeš za ručku ili pomakneš strelicama. Widget i provjere odmah prate novi redoslijed.
+- **Ručna provjera ide preko Nadzornog noda:** osvježavanje u *Moji repetitori i sobe* i na uređaju sada radi kao u widgetu: samo preko Nadzornog noda kad je odabran, uz kratku poruku kad nije spojen ili nema kontakt.
+
+## 2.5.4
+
+- **Animirana putanja poruke:** karta se najprije približi početku pa tek onda točka krene, animacija je 20% brža, a gdje su repetitori gusto raspoređeni karta se više približi.
+- **Odgovori u DM:** dugi pritisak na poruku u kanalu sada nudi i *Odgovori u DM*, što otvara privatni razgovor s autorom s citiranom porukom.
 
 ## 2.5.3
 
