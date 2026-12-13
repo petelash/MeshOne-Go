@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.7
+
+- **Detected channel shows its message:** when a #channel is detected, the message that revealed it is saved to that channel as soon as you add it, so you can see why it was detected.
+
 ## 2.5.6
 
 - **Noise in the widget:** the wide *My repeaters and rooms* widget and the list in the app now show the noise floor next to SNR and TX. The battery moved under the name, next to the time of the reading.
@@ -418,6 +422,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.7
+
+- **Poruka uz detektirani kanal:** kad se detektira #kanal, poruka zbog koje je detektiran sprema se u taj kanal čim ga dodaš, pa vidiš zašto je detektiran.
 
 ## 2.5.6
 
