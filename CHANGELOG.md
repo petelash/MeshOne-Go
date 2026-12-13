@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.6
+
+- **Noise in the widget:** the wide *My repeaters and rooms* widget and the list in the app now show the noise floor next to SNR and TX. The battery moved under the name, next to the time of the reading.
+
 ## 2.5.5
 
 - **Record the route animation:** the camera button on the route map plays the animation from the start, records it as a sharp, smooth video (with the hop and repeater label, and under the map every route on the map written out, each marked as its own dot goes on, also the repeaters with no position, the place reached marked) and opens sharing when it ends.
@@ -414,6 +418,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.6
+
+- **Šum u widgetu:** široki widget *Moji repetitori i sobe* i popis u aplikaciji sada uz SNR i TX pokazuju i šum. Baterija je premještena pod ime, pokraj vremena očitanja.
 
 ## 2.5.5
 
