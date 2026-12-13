@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.8
+
+- **Device counts:** Settings → Device and maintenance → About the device now shows how many contacts and channels are used on the device, for example 187 / 350 and 3 / 40.
+
 ## 2.5.7
 
 - **Detected channel shows its message:** when a #channel is detected, the message that revealed it is saved to that channel as soon as you add it, so you can see why it was detected.
@@ -422,6 +426,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.8
+
+- **Brojevi na uređaju:** u Postavke → Uređaj i održavanje → O uređaju sada piše koliko kontakata i kanala ima na uređaju, npr. 187 / 350 i 3 / 40.
 
 ## 2.5.7
 
