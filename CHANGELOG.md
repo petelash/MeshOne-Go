@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.10
+
+- **Battery percentage like the original app:** the battery percent is now linear from 3.0 V (0 %) to 4.2 V (100 %), the same as the original MeshCore app; before it started at 3.3 V and showed far too little. Battery alarms in percent now trigger at a lower voltage, so check your limits.
+
 ## 2.5.9
 
 - **Clearer error when sharing a contact:** when the node cannot share a contact over the mesh, the app now says that the node has no saved advert of that contact and suggests sharing the card or QR, instead of the wrong "list is full" message.
@@ -430,6 +434,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.10
+
+- **Postotak baterije kao u originalnoj aplikaciji:** postotak se sada računa linearno od 3,0 V (0 %) do 4,2 V (100 %), isto kao u originalnoj MeshCore aplikaciji; prije je počinjao od 3,3 V i pokazivao premalo. Alarmi baterije u postocima sada se javljaju pri nižem naponu, pa provjeri svoje granice.
 
 ## 2.5.9
 
