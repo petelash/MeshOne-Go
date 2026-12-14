@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.9
+
+- **Clearer error when sharing a contact:** when the node cannot share a contact over the mesh, the app now says that the node has no saved advert of that contact and suggests sharing the card or QR, instead of the wrong "list is full" message.
+
 ## 2.5.8
 
 - **Device counts:** Settings → Device and maintenance → About the device now shows how many contacts and channels are used on the device, for example 187 / 350 and 3 / 40.
@@ -426,6 +430,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.9
+
+- **Jasnija greška kod dijeljenja kontakta:** kad node ne može podijeliti kontakt preko mesha, aplikacija sada javlja da node nema spremljen advert tog kontakta i predlaže dijeljenje kartice ili QR-a, umjesto pogrešne poruke „popis je pun“.
 
 ## 2.5.8
 
