@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.11
+
+- **Node console sends every command to the node:** each line typed in the node console now goes as typed to the connected node's own CLI (MeshCore 1.18+ over Bluetooth or USB), so custom firmware commands such as `get radio.rxps` work, and the node's own answer is shown. On older firmware the console still translates the usual commands itself, and `get <variable>` / `vars` read the custom variables fresh from the node.
+
 ## 2.5.10
 
 - **Battery percentage like the original app:** the battery percent is now linear from 3.0 V (0 %) to 4.2 V (100 %), the same as the original MeshCore app; before it started at 3.3 V and showed far too little. Battery alarms in percent now trigger at a lower voltage, so check your limits.
@@ -434,6 +438,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.11
+
+- **Konzola noda šalje svaku naredbu nodu:** svaki redak upisan u konzolu noda sada ide doslovno u CLI spojenog noda (MeshCore 1.18+ preko Bluetootha ili USB-a), pa rade i naredbe custom firmwarea poput `get radio.rxps`, a prikazuje se odgovor samog noda. Na starijem firmwareu konzola i dalje sama prevodi uobičajene naredbe, a `get <varijabla>` / `vars` svježe čitaju prilagođene varijable s noda.
 
 ## 2.5.10
 
