@@ -4,6 +4,13 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.12
+
+- **Animation on the trace map:** "Trace over the map" now has the same animation controls as the message route view: play, pause, step hop by hop, stop and record a video. The dot travels leg by leg, the map follows it, and the SNR labels appear as each leg is done.
+- **Searchable repeater list for manual routes:** when you add a repeater to a manual route (for a DM or towards a repeater), the list opens with a search field; search by name (with or without diacritics) or by hex. The list stays open after a pick, so several repeaters can be added one after another, and shows the route built so far.
+- **Repeaters with the same hash:** a route holds only the first byte of each repeater's key, so two repeaters can share it (e.g. `fb`). The app now remembers which one you picked and shows its name, marks shared hashes in red in the list and in the route, and explains that any of those repeaters can forward the message.
+- **Route type shown next to the path:** the chat header and the contact screen now always show whether the route is automatic, always flood or a manual path.
+
 ## 2.5.11
 
 - **Node console sends every command to the node:** each line typed in the node console now goes as typed to the connected node's own CLI (MeshCore 1.18+ over Bluetooth or USB), so custom firmware commands such as `get radio.rxps` work, and the node's own answer is shown. On older firmware the console still translates the usual commands itself, and `get <variable>` / `vars` read the custom variables fresh from the node.
@@ -438,6 +445,13 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.12
+
+- **Animacija na traceu preko karte:** „Trace preko karte” sada ima iste kontrole animacije kao pregled rute poruke: pokreni, pauza, korak po korak, zaustavi i snimi video. Točka putuje dionicu po dionicu, karta je prati, a SNR oznake pojavljuju se kako koja dionica završi.
+- **Pretraživanje repetitora za ručnu rutu:** kad dodaješ repetitor u ručnu rutu (za DM ili prema repetitoru), popis se otvara s poljem za pretraživanje; traži se po imenu (sa ili bez kvačica) ili po hexu. Popis nakon odabira ostaje otvoren, pa se može dodati više repetitora zaredom, i prikazuje dosad složenu rutu.
+- **Repetitori s istim hashom:** ruta sadrži samo prvi bajt ključa repetitora, pa ga dva repetitora mogu dijeliti (npr. `fb`). Aplikacija sada pamti koji si odabrao i prikazuje njegovo ime, zajednički hash označava crveno na popisu i u ruti te objašnjava da poruku može proslijediti bilo koji od tih repetitora.
+- **Vrsta rute uz putanju:** zaglavlje chata i ekran kontakta sada uvijek pokazuju je li ruta automatska, uvijek flood ili ručna putanja.
 
 ## 2.5.11
 
