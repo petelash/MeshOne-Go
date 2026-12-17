@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.16
+
+- Minor improvements.
+
 ## 2.5.15
 
 - **Trace to a repeater with no known path:** Trace used to go only to direct neighbours when the contact had no stored path (shown as "Flood"), so a repeater reached through other repeaters never answered. Trace now discovers the path first (or uses the one just discovered) and measures along it.
@@ -465,6 +469,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.16
+
+- Manja poboljšanja.
 
 ## 2.5.15
 
