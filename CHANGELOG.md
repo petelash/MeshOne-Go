@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.15
+
+- **Trace to a repeater with no known path:** Trace used to go only to direct neighbours when the contact had no stored path (shown as "Flood"), so a repeater reached through other repeaters never answered. Trace now discovers the path first (or uses the one just discovered) and measures along it.
+- **Discover path saves the path:** with the automatic route, the discovered path is now stored on the node, so messages, logins and Trace use it. The firmware only reports a discovered path and does not store it.
+
 ## 2.5.14
 
 - **TX duty cycle of the connected node:** the header now shows "TX x %" next to the battery: the share of time the node transmitted over the last hour (as much of it as the app has seen; at first the average since power-on). It turns orange from half of the EU limit for the node's frequency (10 % in 869.40–869.65 MHz, 1 % elsewhere in 863–870 MHz) and red from 80 % of it. Read every minute over the link to the node, not over the radio.
@@ -460,6 +465,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.15
+
+- **Trace do repetitora bez poznate putanje:** kad kontakt nije imao spremljenu putanju („Flood”), Trace je išao samo do izravnih susjeda, pa repetitor do kojeg se dolazi preko drugih repetitora nikad nije odgovorio. Trace sada prvo otkrije putanju (ili uzme upravo otkrivenu) i mjeri njome.
+- **Otkrij putanju sprema putanju:** uz automatsku rutu otkrivena putanja sada se sprema na node, pa je koriste poruke, prijava i Trace. Firmware otkrivenu putanju samo javi, a ne sprema je.
 
 ## 2.5.14
 
