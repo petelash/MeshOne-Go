@@ -4,6 +4,13 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.13
+
+- **GPS of the node:** when the connected node has a GPS, "Node location" has a switch to turn it on or off and shows its state in plain words (e.g. "power saving · sleeps in 6 min · no fix · 0 satellites · last sync 20:46", in local time).
+- **GPS position and published position, clearly apart:** the GPS position (where the node really is, from its telemetry) and the published position (what the node sends in adverts and others see) can differ, because the firmware does not always copy one to the other. The location dialog now shows them in two blocks: the GPS position is read when the dialog opens, with "Show on map" and "Publish this position" (copies it into the published one), and a note when the two differ (e.g. "Differs from the GPS position by 9.8 km"). The "Location" row in Node settings shows both when they differ.
+- **One dot for my node on the map:** my node's dot and the bottom-right button now use the GPS position when there is one; a published position elsewhere gets a small grey mark joined by a dashed line ("Published position, this is what others see").
+- **GPS nodes on the map:** a "GPS nodes" button lists your node (with its GPS state) and contacts whose telemetry carried a position; picking one refreshes its position and follows it, with "Refresh location" and automatic refresh. While following your node the panel shows the GPS state and when the position was read.
+
 ## 2.5.12
 
 - **Animation on the trace map:** "Trace over the map" now has the same animation controls as the message route view: play, pause, step hop by hop, stop and record a video. The dot travels leg by leg, the map follows it, and the SNR labels appear as each leg is done.
@@ -445,6 +452,13 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.13
+
+- **GPS noda:** kad spojeni node ima GPS, „Lokacija nodea” ima prekidač za uključivanje i isključivanje te razumljivo stanje (npr. „štedni način · spava za 6 min · nema fixa · 0 satelita · zadnja sinkronizacija 20:46”, po lokalnom vremenu).
+- **GPS pozicija i objavljena lokacija jasno odvojene:** GPS pozicija (gdje je node stvarno, iz telemetrije) i objavljena lokacija (što node šalje u advertima i vide drugi) mogu se razlikovati jer ih firmware ne usklađuje uvijek. Dijalog lokacije sada ih prikazuje u dva bloka: GPS pozicija se čita pri otvaranju, uz „Prikaži na karti” i „Objavi ovu lokaciju” (prepiše je u objavljenu), a kad se razlikuju piše npr. „Razlikuje se od GPS pozicije za 9,8 km”. Red „Lokacija” u postavkama noda tada prikazuje obje.
+- **Jedna točka mog noda na karti:** točka mog noda i gumb dolje desno sada koriste GPS poziciju kad je ima; objavljena lokacija na drugom mjestu dobiva malu sivu oznaku spojenu crtkanom linijom („Objavljena lokacija, ovo vide drugi”).
+- **GPS nodovi na karti:** gumb „GPS nodovi” nabraja tvoj node (sa stanjem GPS-a) i kontakte čija je telemetrija sadržavala poziciju; odabirom se pozicija osvježi i node se prati, uz „Osvježi lokaciju” i automatsko osvježavanje. Dok pratiš svoj node, panel prikazuje stanje GPS-a i kad je pozicija očitana.
 
 ## 2.5.12
 
