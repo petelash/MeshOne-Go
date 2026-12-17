@@ -4,6 +4,14 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.14
+
+- **TX duty cycle of the connected node:** the header now shows "TX x %" next to the battery: the share of time the node transmitted over the last hour (as much of it as the app has seen; at first the average since power-on). It turns orange from half of the EU limit for the node's frequency (10 % in 869.40–869.65 MHz, 1 % elsewhere in 863–870 MHz) and red from 80 % of it. Read every minute over the link to the node, not over the radio.
+- **"TX duty cycle" in Readings:** a card with the value, a bar against the limit and the figures for 10 minutes, the last hour and since power-on.
+- **Repeaters:** the repeater status and admin screens show TX / RX since power-on as a percentage too; "My repeaters and rooms" shows the recent TX duty cycle, worked out from the last two checks, instead of the average since power-on.
+- **Delete messages:** Settings → Contacts and messages has a new "Deleting messages" section: delete all DMs, all channel messages or all messages kept in the app for the chosen node, each after a confirmation that says how many will go. Nothing changes on the node.
+- **Header of a VPN node:** a long address no longer leaves a gap before the battery; it is cut with "…".
+
 ## 2.5.13
 
 - **GPS of the node:** when the connected node has a GPS, "Node location" has a switch to turn it on or off and shows its state in plain words (e.g. "power saving · sleeps in 6 min · no fix · 0 satellites · last sync 20:46", in local time).
@@ -452,6 +460,14 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.14
+
+- **TX duty cycle spojenog noda:** zaglavlje uz bateriju sada prikazuje „TX x %”: koliko je vremena node odašiljao u zadnjih sat vremena (koliko ga je aplikacija pratila; na početku prosjek od paljenja). Postaje narančast od pola EU granice za frekvenciju noda (10 % na 869,40–869,65 MHz, 1 % drugdje na 863–870 MHz) i crven od 80 % granice. Čita se svake minute preko veze s nodom, ne preko radija.
+- **„TX duty cycle” u Očitanjima:** kartica s vrijednošću, trakom prema granici i brojkama za 10 minuta, zadnji sat i od paljenja.
+- **Repetitori:** ekrani statusa i administracije repetitora prikazuju i TX / RX od paljenja u postotku; „Moji repetitori i sobe” prikazuju nedavni TX duty cycle, izračunat iz zadnje dvije provjere, umjesto prosjeka od paljenja.
+- **Brisanje poruka:** Postavke → Kontakti i poruke ima novi odjeljak „Brisanje poruka”: brisanje svih DM poruka, svih poruka kanala ili svih poruka spremljenih u aplikaciji za odabrani node, svako uz potvrdu koja kaže koliko će ih se obrisati. Na nodu se ništa ne mijenja.
+- **Zaglavlje VPN noda:** duga adresa više ne ostavlja rupu prije baterije, nego se skrati s „…”.
 
 ## 2.5.13
 
