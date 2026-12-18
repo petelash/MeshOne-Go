@@ -4,6 +4,14 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.17
+
+- **How far away an advert came from:** Received adverts now show how many hops away the sender is ("direct" when it is in range), the distance and direction from your node when both have a location, and the signal (SNR, RSSI) at your node. Details show the route through named repeaters and how many different routes the advert came by.
+- **Hop animation:** the advert details show a dot travelling from the sender through each repeater to you, with the hop counter going up.
+- **Advert on the map:** a "Map" button shows the sender's position and every route the advert came by, with the same playback as message routes.
+- **"Direct range" filter** in Received adverts.
+- Hops are recorded only for adverts received from this version on, while the app is connected.
+
 ## 2.5.16
 
 - Minor improvements.
@@ -469,6 +477,14 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.17
+
+- **Koliko je daleko pošiljatelj adverta:** primljeni adverti sada pokazuju broj hopova do pošiljatelja („izravno” kad je u dometu). Pokazuju i udaljenost i smjer od tvog nodea, kad oba imaju lokaciju, te signal (SNR, RSSI) na tvom nodeu. U detaljima su putanja kroz imenovane repetitore i broj različitih putanja kojima je advert stigao.
+- **Animacija hopova:** u detaljima adverta točka putuje od pošiljatelja kroz svaki repetitor do tebe, a brojač hopova raste.
+- **Advert na karti:** gumb „Na karti” prikazuje položaj pošiljatelja i sve putanje kojima je advert stigao, s istom animacijom kao putanje poruka.
+- **Filter „Izravni domet”** u primljenim advertima.
+- Hopovi se bilježe samo za adverte primljene od ove verzije, dok je aplikacija spojena.
 
 ## 2.5.16
 
