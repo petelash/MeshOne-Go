@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.18
+
+- **Order of the nodes:** with several nodes connected, hold a node in the node list and drag it to change the order. The node chips in the header follow the same order, and it is kept for the next connection.
+
 ## 2.5.17
 
 - **How far away an advert came from:** Received adverts now show how many hops away the sender is ("direct" when it is in range), the distance and direction from your node when both have a location, and the signal (SNR, RSSI) at your node. Details show the route through named repeaters and how many different routes the advert came by.
@@ -477,6 +481,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.18
+
+- **Redoslijed nodova:** kad je spojeno više nodova, u popisu nodova drži node i povuci ga da promijeniš redoslijed. Oznake nodova u zaglavlju prate isti redoslijed, a on se pamti i za sljedeće spajanje.
 
 ## 2.5.17
 
