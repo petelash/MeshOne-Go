@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.5.19
+
+- **Lines on the charts:** tap the battery chart or drag along it to put a line on a reading and see its time, voltage and percentage. A second line marks a period: its length, the change, and the lowest and highest reading. Both lines can be dragged, and the period can be zoomed in. The noise and SNR charts have it too. The battery now takes the whole width in Readings.
+
 ## 2.5.18
 
 - **Order of the nodes:** with several nodes connected, hold a node in the node list and drag it to change the order. The node chips in the header follow the same order, and it is kept for the next connection.
@@ -481,6 +485,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.5.19
+
+- **Crte na grafovima:** dodirni graf baterije ili povuci po njemu da postaviš crtu na očitanje i vidiš vrijeme, napon i postotak. Druga crta označava razdoblje: koliko je trajalo, promjena te najniže i najviše očitanje. Obje crte možeš povlačiti, a razdoblje uvećati. Isto rade i grafovi šuma i SNR-a. Baterija je u Očitanjima sada preko cijele širine.
 
 ## 2.5.18
 
