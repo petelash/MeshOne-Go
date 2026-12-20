@@ -7,6 +7,8 @@ All notable user-facing changes to MeshOne Go, newest first.
 ## 2.6.0
 
 - **Two new themes** in Settings, Appearance: **Aurora** (see-through panes over soft coloured lights) and **Glass** (glass cards over a dark gradient, with a blue accent). In both, the bar at the bottom floats and list rows are cards.
+- **Messages stay with their channel:** when another channel got the same place on the node, it showed the messages of the previous one. Messages, the scope and the notification setting now follow the channel, also when channels are changed from another app.
+- **Adding a channel never overwrites another one:** when the node did not answer for one of its channel places, the app took that place as free. It now checks with the node first.
 
 ## 2.5.19
 
@@ -493,6 +495,8 @@ Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
 ## 2.6.0
 
 - **Dvije nove teme** u Postavkama, pod Izgled: **Aurora** (prozirne plohe iznad mekih svjetala u boji) i **Glass** (staklene kartice na tamnom prijelazu boja, s plavim naglaskom). U obje donja traka lebdi, a redovi popisa su kartice.
+- **Poruke ostaju uz svoj kanal:** kad je drugi kanal dobio isto mjesto na nodeu, prikazivao je poruke prethodnog. Poruke, scope i postavka obavijesti sada prate kanal, i kad se kanali mijenjaju iz druge aplikacije.
+- **Dodavanje kanala više ne može prepisati postojeći:** ako node nije odgovorio za neko mjesto kanala, aplikacija ga je smatrala slobodnim. Sada prvo provjeri na nodeu.
 
 ## 2.5.19
 
