@@ -4,6 +4,10 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.6.0
+
+- **Two new themes** in Settings, Appearance: **Aurora** (see-through panes over soft coloured lights) and **Glass** (glass cards over a dark gradient, with a blue accent). In both, the bar at the bottom floats and list rows are cards.
+
 ## 2.5.19
 
 - **Lines on the charts:** tap the battery chart or drag along it to put a line on a reading and see its time, voltage and percentage. A second line marks a period: its length, the change, and the lowest and highest reading. Both lines can be dragged, and the period can be zoomed in. The noise and SNR charts have it too. The battery now takes the whole width in Readings.
@@ -485,6 +489,10 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.6.0
+
+- **Dvije nove teme** u Postavkama, pod Izgled: **Aurora** (prozirne plohe iznad mekih svjetala u boji) i **Glass** (staklene kartice na tamnom prijelazu boja, s plavim naglaskom). U obje donja traka lebdi, a redovi popisa su kartice.
 
 ## 2.5.19
 
