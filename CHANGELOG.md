@@ -4,6 +4,11 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.6.2
+
+- **TX duty cycle of the last hour** for the repeaters in My repeaters and rooms: the device screen, the list and the widget show how much of the last hour the repeater transmitted, instead of the average since power-on. It turns orange and red as it nears the legal limit (10 % at 869.4–869.65 MHz, 1 % elsewhere in 868 MHz), and a notification comes when it goes over it.
+- **TX chart:** a separate chart of the TX duty cycle under the battery chart, with the legal limit as a dashed line. A line put on one chart stands on the other too.
+
 ## 2.6.1
 
 - Minor refinements to the Glass theme.
@@ -495,6 +500,11 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.6.2
+
+- **TX duty cycle zadnjeg sata** za repetitore u Mojim repetitorima i sobama: ekran uređaja, popis i widget pokazuju koliko je repetitor emitirao u zadnjem satu, umjesto prosjeka od paljenja. Postaje narančast i crven kako se približava zakonskoj granici (10 % na 869,4–869,65 MHz, 1 % drugdje u 868 MHz), a kad je prijeđe, stiže obavijest.
+- **Graf TX-a:** poseban graf TX duty cyclea ispod grafa baterije, sa zakonskom granicom kao isprekidanom crtom. Crta postavljena na jednom grafu stoji i na drugom.
 
 ## 2.6.1
 
