@@ -4,6 +4,16 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.6.3
+
+- **TX duty cycle after a restart:** the value for the last hour could be far too high, with a false notification about the legal limit, when the repeater had restarted within the last 7 days. The app compared the reading with one from before the restart. The value now matches the chart.
+- The scale of the TX chart no longer goes below zero.
+- **Telemetry:** the battery percentage stands next to the voltage of the node, and a "Copy coordinates" button copies its GPS position.
+- **Time of the GPS position in telemetry:** a repeater, room server or sensor with firmware 1.19 or newer, where you are logged in as admin, now also shows when its GPS had that position ("GPS read 12 min ago"). It costs one more short request. The map shows it for the node you follow too. A companion of your own is asked directly while it is connected to the app, otherwise over radio, when it allows remote commands (CLI) for the node you ask from.
+- **Remote commands to a companion** were sent in a form it does not run; fixed.
+- **Map, when the GPS of your node is off or has no fix:** its dot is grey and shows how old the position is ("GPS off · 3 h ago"). The last position and its time are kept on the phone.
+- **Pasting a text that is too long** no longer does nothing: the whole text appears with a red counter, and sending waits until it is shortened. The same goes for the owner info of a repeater.
+
 ## 2.6.2
 
 - **TX duty cycle of the last hour** for the repeaters in My repeaters and rooms: the device screen, the list and the widget show how much of the last hour the repeater transmitted, instead of the average since power-on. It turns orange and red as it nears the legal limit (10 % at 869.4–869.65 MHz, 1 % elsewhere in 868 MHz), and a notification comes when it goes over it.
@@ -500,6 +510,16 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.6.3
+
+- **TX duty cycle nakon restarta:** vrijednost za zadnji sat mogla je biti puno previsoka, uz lažnu obavijest o zakonskoj granici, ako se repetitor restartao u zadnjih 7 dana. Aplikacija je očitanje uspoređivala s onim prije restarta. Vrijednost se sada slaže s grafom.
+- Skala TX grafa više ne ide ispod nule.
+- **Telemetrija:** uz napon nodea stoji i postotak baterije, a gumb „Kopiraj koordinate” kopira njegov GPS položaj.
+- **Vrijeme GPS pozicije u telemetriji:** za repetitor, sobu ili senzor s firmwareom 1.19 ili novijim, na kojem si prijavljen kao admin, sada piše i kad je GPS očitao tu poziciju („GPS očitan prije 12 min”). To je jedan kratki upit više. Karta to pokazuje i za node koji pratiš. Tvoj vlastiti companion pita se izravno dok je spojen na aplikaciju, a inače preko radija, ako dopušta udaljene naredbe (CLI) nodeu s kojeg pitaš.
+- **Udaljene naredbe companionu** slale su se u obliku koji on ne izvršava; ispravljeno.
+- **Karta, kad je GPS tvog nodea isključen ili nema fixa:** točka je siva i pokazuje koliko je pozicija stara („GPS isključen · prije 3 h”). Zadnja pozicija i njezino vrijeme pamte se na mobitelu.
+- **Lijepljenje predugog teksta** više ne ostaje bez učinka: pojavi se cijeli tekst s crvenim brojačem, a slanje čeka dok ga ne skratiš. Isto vrijedi za podatke o vlasniku repetitora.
 
 ## 2.6.2
 
