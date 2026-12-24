@@ -4,6 +4,22 @@
 
 All notable user-facing changes to MeshOne Go, newest first.
 
+## 2.6.6
+
+- **Sensors can be managed like repeaters:** the contact screen of a sensor now has "Open management", with telemetry, a command line and settings (name, radio, position, clock, advert intervals, admin password, restart and more). Only what sensor firmware supports is offered.
+- **Login to a sensor without a password** works when the sensor already knows your node, for example as admin.
+- Quick buttons of the command line are separate for sensors, with commands for attached sensors and digital outputs.
+- **GPS switch for remote nodes:** turn the GPS of a repeater, room server or sensor you manage on and off in its Settings, without typing commands. For a companion that allows you remote commands the switch is above its command line.
+
+## 2.6.5
+
+- **Try it without a device:** the connection screen has a demo node with made-up contacts, messages and repeaters. It works without a radio and without internet, and nothing is sent. Any password works for signing in to its repeaters.
+
+## 2.6.4
+
+- Prepared for Android 16 and for phones with 16 KB memory pages.
+- A link to the privacy policy in Settings, About.
+
 ## 2.6.3
 
 - **TX duty cycle after a restart:** the value for the last hour could be far too high, with a false notification about the legal limit, when the repeater had restarted within the last 7 days. The app compared the reading with one from before the restart. The value now matches the chart.
@@ -510,6 +526,22 @@ All notable user-facing changes to MeshOne Go, newest first.
 # Popis promjena (hrvatski)
 
 Sve važnije promjene u MeshOne Go za korisnike, od najnovije.
+
+## 2.6.6
+
+- **Senzorima se upravlja kao i repetitorima:** na ekranu kontakta senzora sada postoji „Otvori upravljanje”, s telemetrijom, naredbenom linijom i postavkama (naziv, radio, pozicija, sat, intervali adverta, admin lozinka, restart i drugo). Nudi se samo ono što firmware senzora podržava.
+- **Prijava na senzor bez lozinke** radi kad senzor već poznaje tvoj node, npr. kao admina.
+- Brzi gumbi naredbene linije odvojeni su za senzore, s naredbama za priključene senzore i digitalne izlaze.
+- **Prekidač za GPS udaljenih nodeova:** GPS repetitora, sobe ili senzora kojim upravljaš uključuješ i isključuješ u njegovim Postavkama, bez upisivanja naredbi. Za companion koji ti dopušta udaljene naredbe prekidač je iznad naredbenog retka.
+
+## 2.6.5
+
+- **Isprobaj bez uređaja:** na ekranu za spajanje je probni node s izmišljenim kontaktima, porukama i repetitorima. Radi bez uređaja i bez interneta, a ništa se ne šalje. Za prijavu na njegove repetitore vrijedi svaka lozinka.
+
+## 2.6.4
+
+- Prilagođeno Androidu 16 i mobitelima sa 16 KB memorijskim stranicama.
+- Link na politiku privatnosti u Postavke, O aplikaciji.
 
 ## 2.6.3
 
