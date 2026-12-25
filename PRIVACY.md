@@ -2,7 +2,7 @@
 
 **English** · [Hrvatski](#hrvatski)
 
-**App:** MeshOne Go (`hr.embyte.meshcorego`) · **Developer:** Marinko Vrbanić · **Effective from:** 24 December 2026
+**App:** MeshOne Go (GitHub: `hr.embyte.meshcorego`, Google Play: `hr.mbyte.meshonego`) · **Developer:** Marinko Vrbanić · **Effective from:** 24 December 2026
 
 MeshOne Go is a client for MeshCore radio nodes. It has no accounts of its own, no ads, no analytics and no server of its own. **The developer receives no data from the app.**
 
@@ -37,7 +37,7 @@ Questions: [GitHub issues](https://github.com/petelash/MeshOne-Go/issues) (publi
 <a id="hrvatski"></a>
 # Politika privatnosti
 
-**Aplikacija:** MeshOne Go (`hr.embyte.meshcorego`) · **Autor:** Marinko Vrbanić · **Vrijedi od:** 24. prosinca 2026.
+**Aplikacija:** MeshOne Go (GitHub: `hr.embyte.meshcorego`, Google Play: `hr.mbyte.meshonego`) · **Autor:** Marinko Vrbanić · **Vrijedi od:** 24. prosinca 2026.
 
 MeshOne Go je klijent za MeshCore radijske nodove. Nema vlastite korisničke račune, oglase, analitiku ni vlastiti poslužitelj. **Autor od aplikacije ne prima nikakve podatke.**
 
